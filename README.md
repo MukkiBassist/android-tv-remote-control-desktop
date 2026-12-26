@@ -22,7 +22,7 @@ The application automatically scans your local network using mDNS (`zeroconf`) t
 * **System Tray Support:** Minimizes to the system tray when closed.
 
 <div align="center">
-  <img src="https://github.com/MukkiBassist/android-tv-remote-control-desktop/blob/main/resources/screenshot.png?raw=true" alt="Android TV Remote Control Desktop Screenshot" width="800" />
+  <img src="resources/screenshot.png" alt="Android TV Remote Control Desktop Screenshot" width="800" />
 </div>
 
 ## 🚀 Quick Start
